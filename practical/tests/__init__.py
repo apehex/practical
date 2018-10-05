@@ -2,4 +2,4 @@
 
 __author__ = """apehex"""
 __email__ = '17317183+apehex@users.noreply.github.com'
-__version__ = '0.1.0'
+__version__ = '0.2.0'

@@ -36,7 +36,7 @@ from practical.web import (
 
 __author__ = """apehex"""
 __email__ = '17317183+apehex@users.noreply.github.com'
-__version__ = '0.4.3'
+__version__ = '0.4.4'
 
 __all__ = [
     'convert_dict_to_array',
